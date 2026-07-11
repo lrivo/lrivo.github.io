@@ -1,0 +1,22 @@
+# Generated files by Hugo
+/public/
+/resources/_gen/
+/assets/jsconfig.json
+
+# Hugo lock files
+.hugo_build.lock
+
+# Local development / OS files
+.DS_Store
+Thumbs.db
+.cache/
+.sass-cache/
+
+# IDE and Editor files
+*.swp
+*.swo
+*.bak
+
+# Local environment overrides (if you use them)
+.env
+.env.local
